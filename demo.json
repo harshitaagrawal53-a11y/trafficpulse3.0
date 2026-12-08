@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "label": "DEMONSTRATION MODE — SIMULATED DATA",
+    "isSimulated": true,
+    "monitoredSegments": 18
+  },
+  "corridors": [
+    {
+      "id": "north-ring",
+      "name": "North Ring Expressway",
+      "code": "NR-01",
+      "avgSpeedKmh": 48,
+      "congestionIndex": 0.42,
+      "status": "Moderate",
+      "predictedRisk30": 54
+    },
+    {
+      "id": "harbor-arterial",
+      "name": "Harbor Bridge Arterial",
+      "code": "HB-04",
+      "avgSpeedKmh": 29,
+      "congestionIndex": 0.71,
+      "status": "Elevated",
+      "predictedRisk30": 79
+    },
+    {
+      "id": "central-boulevard",
+      "name": "Central Tech Boulevard",
+      "code": "CT-09",
+      "avgSpeedKmh": 58,
+      "congestionIndex": 0.24,
+      "status": "Flowing",
+      "predictedRisk30": 31
+    }
+  ],
+  "alerts": [
+    {
+      "id": "demo-alert-harbor",
+      "title": "Elevated simulated congestion risk",
+      "message": "Harbor Bridge Arterial has a simulated 30-minute congestion risk of 79%.",
+      "corridor": "Harbor Bridge Arterial (HB-04)",
+      "label": "DEMO ALERT"
+    },
+    {
+      "id": "demo-alert-north",
+      "title": "Moderate sample corridor load",
+      "message": "North Ring Expressway is reporting a sample network load index of 42%.",
+      "corridor": "North Ring Expressway (NR-01)",
+      "label": "SAMPLE DATA"
+    }
+  ]
+}
